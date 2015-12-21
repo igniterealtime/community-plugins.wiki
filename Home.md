@@ -1,3 +1,5 @@
+Openfire Community Plugins
+========
 [![Build Status](https://travis-ci.org/igniterealtime/community-plugins.svg?branch=master)](https://travis-ci.org/igniterealtime/community-plugins)
 
 Welcome to the community-plugins wiki!
