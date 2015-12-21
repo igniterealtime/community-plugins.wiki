@@ -1,3 +1,5 @@
+[![Build Status](https://travis-ci.org/igniterealtime/community-plugins.svg?branch=master)](https://travis-ci.org/igniterealtime/community-plugins)
+
 Welcome to the community-plugins wiki!
 
 Home for Openfire plugins that are not included in the core set of plugins. They include:
