@@ -19,7 +19,7 @@ Openfire Meetings provides a web-based real-time communications application that
 With the optional Openfire Meetings Chrome Extension, these additional features are available:
 * Screen sharing;
 * Co-browsing;
-* Application sharing (PDF presentation, Realtime collaborative scrum board, drawing and text editor) 
+* Application sharing (PDF presentation, URL sharing like youtube videos, google maps, drawing and text editor) 
 
 When a Remote Desktop Control Native Application is combined with the Openfire Meetings Chrome Extension, the
 following features are enabled:
