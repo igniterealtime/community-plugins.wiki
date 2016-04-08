@@ -1,4 +1,3 @@
-# Openfire Meetings Plugin
 An [Openfire](http://www.igniterealtime.org/projects/openfire/) plugin that provides high quality, scalable video
 conferences using Jitsi Meet and Jitsi Videobridge.
 
