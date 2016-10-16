@@ -1,5 +1,3 @@
-# Openfire Meetings 0.4.x Branch Notes
-
 The purpose of this wiki page is to document the progress of Openfire Meetings (ofmeet) 0.4.x branch. This development is to get ofmeet back in synch with the current development code from the JitsiBridge XMPP component, the lib-jitsi-meet JavaScript library and the jitsi-meet web application.
 
 In porting the code and assembling everything into a single Openfire plugin, two types of changes/modifications will be made to the original code.
@@ -9,13 +7,13 @@ In porting the code and assembling everything into a single Openfire plugin, two
 
 Changes for type 1 will be stamped with the initials BAO and issues or PRs will be made on the respective Jitsi project repos. Until the PRs or Issues are cleared, every time new code is imported, these modifications must be applied.
 
-The following ofmeet features should work out-of-box after type 1 changes have been applied unless the Jitsi project introduce changes to their code that breaks them. They include:
+The following ofmeet features should work out-of-box after type 1 changes have been applied unless the Jitsi project introduce changes to their code that breaks them. **They include:**
 
 1. Audio and video conferencing via focus user from jits-meet and candy web applications.
 1. Openfire XMPP user authentication (http-bind and web-sockets) via authenticated jetty web session 
 1. Screen sharing via Openfire Meetings Chrome extension.
 
-The following jitsi-meet features will require more work to replicate expected behaviour in Prosody or to replace the dependent external service with an equivalent openfire feature.
+**The following jitsi-meet features will require more work to replicate expected behaviour in Prosody or to replace the dependent external service with an equivalent openfire feature.**
 
 1. Use Openfire vCards for user profiles and Avatars
 1. Consolidate all user references to the same openfire user
@@ -23,7 +21,7 @@ The following jitsi-meet features will require more work to replicate expected b
 
 Changes for type 2 will be in a separate module/plugin/class or whatever container needed for the isolation. Commits will be discrete blocks of code changes of either type 1 or type 2.
 
-List of Type 2 changes to be made
+**List of Type 2 changes to be made**
 
 1. Support for Telephone conferencing via SIP using FreeSwitch and ofswitch plugin
 1. Support for MUC Rooms and URL Bookmarks
