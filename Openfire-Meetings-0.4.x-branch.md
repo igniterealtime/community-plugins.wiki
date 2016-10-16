@@ -25,7 +25,7 @@ Changes for type 2 will be in a separate module/plugin/class or whatever contain
 
 1. Support for Telephone conferencing via SIP using FreeSwitch and ofswitch plugin
 1. Support for MUC Rooms and URL Bookmarks
-1. Meeting planning, calendar and invitation by email
+1. Meeting planning via calendar or by quartz scheduling with invitation by email and web notifications
 1. Integration with Openfire Meetings Chrome extension for application sharing, co-browsing and cursor sharing.
 1. Remote desktop control via binary messages using Data channels and a native messaging host application
 1. Support for collaboration apps; PDF sharing, coop-editing, coop-drawing, and url sharing.
