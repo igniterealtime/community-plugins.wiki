@@ -6,6 +6,28 @@
 
 ### Table of Contents
 
+#### [Chat](#Chat)
+
+*   [`get /restapi/v1/chat/contacts`](#restapiV1ChatContactsGet)
+*   [`post /restapi/v1/chat/contacts`](#restapiV1ChatContactsPost)
+*   [`delete /restapi/v1/chat/contacts/{rosterJid}`](#restapiV1ChatContactsRosterJidDelete)
+*   [`put /restapi/v1/chat/contacts/{rosterJid}`](#restapiV1ChatContactsRosterJidPut)
+*   [`get /restapi/v1/chat/messages`](#restapiV1ChatMessagesGet)
+*   [`post /restapi/v1/chat/messages/{to}`](#restapiV1ChatMessagesToPost)
+*   [`post /restapi/v1/chat/presence`](#restapiV1ChatPresencePost)
+*   [`get /restapi/v1/chat/rooms`](#restapiV1ChatRoomsGet)
+*   [`delete /restapi/v1/chat/rooms/{roomName}`](#restapiV1ChatRoomsRoomNameDelete)
+*   [`get /restapi/v1/chat/rooms/{roomName}`](#restapiV1ChatRoomsRoomNameGet)
+*   [`post /restapi/v1/chat/rooms/{roomName}/{invitedJid}`](#restapiV1ChatRoomsRoomNameInvitedJidPost)
+*   [`get /restapi/v1/chat/rooms/{roomName}/occupants`](#restapiV1ChatRoomsRoomNameOccupantsGet)
+*   [`get /restapi/v1/chat/rooms/{roomName}/participants`](#restapiV1ChatRoomsRoomNameParticipantsGet)
+*   [`post /restapi/v1/chat/rooms/{roomName}`](#restapiV1ChatRoomsRoomNamePost)
+*   [`put /restapi/v1/chat/rooms/{roomName}`](#restapiV1ChatRoomsRoomNamePut)
+*   [`get /restapi/v1/chat/users`](#restapiV1ChatUsersGet)
+*   [`delete /restapi/v1/chat/users/{propertyName}`](#restapiV1ChatUsersPropertyNameDelete)
+*   [`post /restapi/v1/chat/users/{propertyName}`](#restapiV1ChatUsersPropertyNamePost)
+*   [`post /restapi/v1/chat/xmpp`](#restapiV1ChatXmppPost)
+
 #### [Admin](#Admin)
 
 *   [`get /restapi/v1/archive/messages/unread/{jid}`](#restapiV1ArchiveMessagesUnreadJidGet)
@@ -82,28 +104,6 @@
 *   [`put /restapi/v1/users/{username}/roster/{rosterJid}`](#restapiV1UsersUsernameRosterRosterJidPut)
 *   [`get /restapi/v1/userservice`](#restapiV1UserserviceGet)
 *   [`post /restapi/v1/userservice`](#restapiV1UserservicePost)
-
-#### [Chat](#Chat)
-
-*   [`get /restapi/v1/chat/contacts`](#restapiV1ChatContactsGet)
-*   [`post /restapi/v1/chat/contacts`](#restapiV1ChatContactsPost)
-*   [`delete /restapi/v1/chat/contacts/{rosterJid}`](#restapiV1ChatContactsRosterJidDelete)
-*   [`put /restapi/v1/chat/contacts/{rosterJid}`](#restapiV1ChatContactsRosterJidPut)
-*   [`get /restapi/v1/chat/messages`](#restapiV1ChatMessagesGet)
-*   [`post /restapi/v1/chat/messages/{to}`](#restapiV1ChatMessagesToPost)
-*   [`post /restapi/v1/chat/presence`](#restapiV1ChatPresencePost)
-*   [`get /restapi/v1/chat/rooms`](#restapiV1ChatRoomsGet)
-*   [`delete /restapi/v1/chat/rooms/{roomName}`](#restapiV1ChatRoomsRoomNameDelete)
-*   [`get /restapi/v1/chat/rooms/{roomName}`](#restapiV1ChatRoomsRoomNameGet)
-*   [`post /restapi/v1/chat/rooms/{roomName}/{invitedJid}`](#restapiV1ChatRoomsRoomNameInvitedJidPost)
-*   [`get /restapi/v1/chat/rooms/{roomName}/occupants`](#restapiV1ChatRoomsRoomNameOccupantsGet)
-*   [`get /restapi/v1/chat/rooms/{roomName}/participants`](#restapiV1ChatRoomsRoomNameParticipantsGet)
-*   [`post /restapi/v1/chat/rooms/{roomName}`](#restapiV1ChatRoomsRoomNamePost)
-*   [`put /restapi/v1/chat/rooms/{roomName}`](#restapiV1ChatRoomsRoomNamePut)
-*   [`get /restapi/v1/chat/users`](#restapiV1ChatUsersGet)
-*   [`delete /restapi/v1/chat/users/{propertyName}`](#restapiV1ChatUsersPropertyNameDelete)
-*   [`post /restapi/v1/chat/users/{propertyName}`](#restapiV1ChatUsersPropertyNamePost)
-*   [`post /restapi/v1/chat/xmpp`](#restapiV1ChatXmppPost)
 
 # <a name="Admin">Admin</a>
 
