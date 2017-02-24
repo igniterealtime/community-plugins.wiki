@@ -1,7 +1,3 @@
-# Chat API for Openfire
-
-Chat API REST+SSE Documentation
-
 ## Access
 
 ## <a name="__Methods">Methods</a>
